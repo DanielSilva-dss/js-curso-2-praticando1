@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <h1>Grupos de Botões Separados</h1>
+    </header>
+    
+    <main class="container">
+        <div class="result">
+            <h3>Resultado:</h3>
+            <p id="result-content">Clique em algum botão para ver o resultado.</p>
+        </div>
+
+        <div class="separator"></div>
+
+        <div class="button-group">
+            <h2 class="group-title">Funções de Mensagem</h2>
+            <button onclick="exibirMensagemNoConsole()" class="button message-button">Console</button>
+            <button onclick="exibirAlerta()" class="button message-button">Alert</button>
+            <button onclick="exibirPrompt()" class="button message-button">Prompt</button>
+        </div>
+        
+        <div class="separator"></div>
+        
+        <div class="button-group">
+            <h2 class="group-title">Operações Matemáticas</h2>
+            <button onclick="somandoDoisNumeros()" class="button math-button">Soma</button>
+            <button onclick="multiplicandoDoisNumeros()" class="button math-button">Multiplicação</button>
+            <button onclick="dividindoDoisNumeros()" class="button math-button">Divisão</button>
+        </div>
+    </main>
+
+      <script src="app.js"></script>
+</body>
+</html>
